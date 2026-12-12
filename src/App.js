@@ -2,18 +2,20 @@ import { Route, Routes } from "react-router-dom";
 import Header from "./components/Header";
 import HomePage from "./pages/HomePage";
 import MoviesPage from "./pages/MoviesPage";
-import MoviesDetailsPage from "./pages/MovieDetailsPage";
+import MovieDetailsPage from "./pages/MovieDetailsPage";
 import Reviews from "./components/Reviews";
 import Cast from "./components/Cast";
+import { useState } from "react";
 
 function App() {
+  const [from, setFrom] = useState(null);
   return (
     <div>
       <Header/>
       <Routes>
-        <Route path="/" element={<HomePage/>}/>
-        <Route path="/movies" element={<MoviesPage/>}/>
-        <Route path="/movies/:movieId" element={<MoviesDetailsPage/>}>
+        <Route path="/" element={<HomePage setFrom={setFrom}/>}/>
+        <Route path="/movies" element={<MoviesPage setFrom={setFrom}/>}/>
+        <Route path="/movies/:movieId" element={<MovieDetailsPage from={from}/>}>
           <Route path="reviews" element={<Reviews/>}/>
           <Route path="cast" element={<Cast/>}/>
         </Route>
