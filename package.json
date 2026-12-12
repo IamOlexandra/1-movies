@@ -2,7 +2,7 @@
   "name": "1.movies",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://iamolexandra.github.io/1.movies/",
+  "homepage": "https://iamolexandra.github.io/1-movies/",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",
