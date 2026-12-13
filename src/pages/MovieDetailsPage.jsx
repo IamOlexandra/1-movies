@@ -13,7 +13,7 @@ const StyledLink = styled(NavLink)`
 `;
 
 
-export default function MovieDetailsPage({from}) {
+export default function MovieDetailsPage({from1}) {
     const [movie, setMovie] = useState();
     const params = useParams();
     async function getMovieDetails() {
@@ -31,7 +31,7 @@ export default function MovieDetailsPage({from}) {
     }, []);
     return (
         <main>
-            {from && (<Link to={from}>Go back</Link>)}
+            {from1 && (<Link to={from1}>Go back</Link>)}
             {movie && (
                 <>
                     <h1>{movie.title} ({movie.release_date.slice(0, 4)})</h1>

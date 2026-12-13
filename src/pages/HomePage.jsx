@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { options } from "../options";
 import { Link } from "react-router-dom";
 
-export default function HomePage({setFrom}) {
+export default function HomePage({setFrom1 = () => {}}) {
     const [movies, setMovies] = useState(null);
     async function getMovies() {
         try {
@@ -14,7 +14,7 @@ export default function HomePage({setFrom}) {
         }
     }
     useEffect(() => {
-        setFrom("/");
+        setFrom1("/");
         getMovies();
     }, []);
 

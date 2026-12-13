@@ -8,14 +8,14 @@ import Cast from "./components/Cast";
 import { useState } from "react";
 
 function App() {
-  const [from, setFrom] = useState(null);
+  const [from1, setFrom1] = useState("");
   return (
     <div>
       <Header/>
       <Routes>
-        <Route path="/" element={<HomePage setFrom={setFrom}/>}/>
-        <Route path="/movies" element={<MoviesPage setFrom={setFrom}/>}/>
-        <Route path="/movies/:movieId" element={<MovieDetailsPage from={from}/>}>
+        <Route path="/" element={<HomePage setFrom1={setFrom1}/>}/>
+        <Route path="/movies" element={<MoviesPage setFrom1={setFrom1}/>}/>
+        <Route path="/movies/:movieId" element={<MovieDetailsPage from1={from1}/>}>
           <Route path="reviews" element={<Reviews/>}/>
           <Route path="cast" element={<Cast/>}/>
         </Route>

@@ -2,9 +2,9 @@ import { useEffect, useState } from "react";
 import { options } from "../options";
 import { Link } from "react-router-dom";
 
-export default function MoviesPage({setFrom}) {
+export default function MoviesPage({setFrom1 = () => {}}) {
     useEffect(() => {
-        setFrom("/movies");
+        setFrom1("/movies");
     }, []);
     const [search, setSearch] = useState("");
     const [movies, setMovies] = useState(null);
