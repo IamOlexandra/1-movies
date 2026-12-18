@@ -21,7 +21,6 @@ export default function MovieDetailsPage({from1}) {
             const response = await fetch(`https://api.themoviedb.org/3/movie/${params.movieId}?language=en-US`, options);
             const data = await response.json();
             setMovie(data);
-            console.log(data);
         } catch(error) {
             console.error(error);
         }
