@@ -1,0 +1,9 @@
+"use strict";(Array.isArray(globalThis.webpackChunk_1_movies)?globalThis.webpackChunk_1_movies:globalThis.webpackChunk_1_movies=[]).push([[506],{954(e,s,i){i.d(s,["f",0,{method:"GET",headers:{accept:"application/json",Authorization:"Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIwNDNmNDFmOTJjMmFiYmRjNWMwZWJhNzdjYTRiODVmMyIsIm5iZiI6MTc5NTgwMDAyNy4wOTEsInN1YiI6IjZiMDliYmRiOWQ5MGFiOTE3ZmUwMTA2ZCIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ._FSxKZF_71yGp2g6p8B9BaboF5-zowgFHrgQfTbjMBA"}}])},506(e,s,i){i.r(s),i.d(s,{default:()=>h});var r=i(612),a=i(820),t=i(954),o=i(43),c=i(579);const n=(0,a.Ay)(r.k2)`
+    background-color: blue;
+    color: white;
+
+    &.active {
+      background-color: orange;
+    }
+`;function h({from1:e}){const[s,i]=(0,o.useState)(),a=(0,r.g)();return(0,o.useEffect)(()=>{!async function(){try{const e=await fetch(`https://api.themoviedb.org/3/movie/${a.movieId}?language=en-US`,t.f),s=await e.json();i(s)}catch(e){console.error(e)}}()},[]),(0,c.jsxs)("main",{children:[e&&(0,c.jsx)(r.N_,{to:e,children:"Go back"}),s&&(0,c.jsxs)(c.Fragment,{children:[(0,c.jsxs)("h1",{children:[s.title," (",s.release_date.slice(0,4),")"]}),(0,c.jsx)("img",{src:"https://image.tmdb.org/t/p/w300"+s.poster_path,alt:s.title}),(0,c.jsxs)("p",{children:["User score: ",10*s.vote_average,"%"]}),(0,c.jsxs)("p",{children:["Overview: ",s.overview]}),(0,c.jsxs)("p",{children:["Genres: ",s.genres.map((e,i)=>i!==s.genres.length-1?(0,c.jsxs)("span",{children:[e.name,", "]},e.id):(0,c.jsx)("span",{children:e.name},e.id))]}),(0,c.jsx)(n,{to:"reviews",children:"Reviews"}),(0,c.jsx)(n,{to:"cast",children:"Cast"}),(0,c.jsx)(r.sv,{})]})]})}}}]);
+//# sourceMappingURL=506.1780ed49.chunk.js.map
