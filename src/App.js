@@ -1,11 +1,12 @@
 import { Route, Routes } from "react-router-dom";
 import Header from "./components/Header";
-import HomePage from "./pages/HomePage";
-import MoviesPage from "./pages/MoviesPage";
-import MovieDetailsPage from "./pages/MovieDetailsPage";
-import Reviews from "./components/Reviews";
-import Cast from "./components/Cast";
-import { useState } from "react";
+import { lazy, useState } from "react";
+
+const HomePage = lazy(() => import("./pages/HomePage"));
+const MoviesPage = lazy(() => import("./pages/MoviesPage"));
+const MovieDetailsPage = lazy(() => import("./pages/MovieDetailsPage"));
+const Reviews = lazy(() => import("./components/Reviews"));
+const Cast = lazy(() => import("./components/Cast"));
 
 function App() {
   const [from1, setFrom1] = useState("");
